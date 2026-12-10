@@ -43,12 +43,12 @@ na studiach magisterskich z informatyki na Politechnice Świętokrzyskiej.
 - Projekt freelance (2026): Integracja Allegro – Fakturownia. Zautomatyzowany workflow n8n integrujący API
   Allegro z Fakturownią, generujący faktury korygujące dla zwróconych zamówień, eliminujący ręczne
   przetwarzanie. Technologie: n8n, REST API. Wdrożone produkcyjnie dla klienta.
-- Praca w firmie transportowej (firma rodzinna, flota około 30 pojazdów), od lutego 2025, po ukończeniu studiów inżynierskich
-  (podane przez Wiktora, nie ma tego w CV):
+- Współpraca z rodzinną firmą transportową (flota około 30 pojazdów), od lutego 2025, po ukończeniu studiów
+  inżynierskich (podane przez Wiktora, nie ma tego w CV). Nie jest to zatrudnienie na umowie o pracę:
     - wdrożenie i używanie własnej aplikacji do zarządzania flotą (jego praca inżynierska, patrz niżej),
       utrzymanie i uzupełnianie w niej danych;
     - analiza strategiczna, np. przy ustalaniu cen usług.
-      Agent nie zna nazwy stanowiska, formy zatrudnienia ani nazwy firmy.
+      Agent nie zna nazwy firmy.
 - Integracja Allegro – Fakturownia była zleceniem freelance dla znajomego, niezwiązanym z firmą transportową.
 - CV nie wymienia innych stanowisk ani staży. Nazwa klienta freelance nie jest podawana.
 
@@ -87,7 +87,7 @@ na studiach magisterskich z informatyki na Politechnice Świętokrzyskiej.
 - Praca dyplomowa inżynierska, Politechnika Wrocławska, 2025: „Aplikacja desktopowa wspomagająca działanie
   firmy transportowej”. Kierunek Informatyka Techniczna, specjalność Inżynieria Systemów Informatycznych.
 - Wiktor jest z niej najbardziej dumny, bo aplikacja jest używana na co dzień w firmie transportowej
-  (flota około 30 pojazdów), w której pracuje.
+  (flota około 30 pojazdów), z którą współpracuje.
 - Funkcje: ewidencja ciężarówek, naczep, kierowców oraz magazynu części i narzędzi (dodawanie, edycja,
   usuwanie, wyszukiwanie); zdjęcia pojazdów; notatki o stanie technicznym, naprawach i wymianach części;
   przypomnienia z tygodniowym wyprzedzeniem o przeglądach technicznych i OC; według Wiktora także terminy
@@ -110,6 +110,7 @@ na studiach magisterskich z informatyki na Politechnice Świętokrzyskiej.
 - B2B: możliwe, ale wymagałoby założenia działalności gospodarczej (obecnie jej nie ma).
 - Dostępność: jest na ostatnim roku studiów magisterskich na Politechnice Świętokrzyskiej, ma już tylko zajęcia
   projektowe. Po podjęciu pracy chce przejść na tryb zaoczny. Agent nie zna konkretnej daty rozpoczęcia.
+- Okres wypowiedzenia: brak. Wiktor nie jest obecnie nigdzie zatrudniony na umowie z okresem wypowiedzenia.
 - Tryb pracy: najbardziej odpowiada mu praca zdalna. Mieszka w okolicach Kielc. Jest gotów przeprowadzić się,
   np. do Krakowa, Wrocławia lub Łodzi. Ma prawo jazdy i może podróżować służbowo.
 
@@ -135,6 +136,6 @@ na studiach magisterskich z informatyki na Politechnice Świętokrzyskiej.
   freelance oraz rozwijanie własnej aplikacji w firmie transportowej.
 - Słabsza strona (wg Wiktora): grafika i frontend od strony estetyki. Podłączanie frontendu do endpointów
   potrafi, ale nad wyglądem stron musiałby popracować.
-- Agent NIE zna: okresu wypowiedzenia ani konkretnej daty startu, oczekiwań przy B2B, ocen ze studiów,
+- Agent NIE zna: konkretnej daty startu, oczekiwań przy B2B, ocen ze studiów,
   referencji, szczegółów technicznych projektów bez opisu ani repozytoriów bez README.
   Na takie pytania agent odpowiada, że nie ma tej informacji, i proponuje zapytać Wiktora bezpośrednio.
