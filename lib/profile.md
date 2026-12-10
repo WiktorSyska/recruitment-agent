@@ -1,6 +1,6 @@
 # Profil kandydata: Wiktor Syska
 
-Źródła: CV kandydata (2026) oraz publiczne repozytoria GitHub (github.com/WiktorSyska).
+Źródła: CV kandydata (2026), publiczne repozytoria GitHub (github.com/WiktorSyska) oraz odpowiedzi Wiktora na pytania uzupełniające (grudzień 2026).
 Tylko poniższe fakty są potwierdzone. Wszystko, czego tu nie ma, jest NIEZNANE.
 
 ## Podstawowe informacje
@@ -31,11 +31,11 @@ na studiach magisterskich z informatyki na Politechnice Świętokrzyskiej.
 - Testowanie: JUnit, Mockito, Selenium.
 - Narzędzia i platformy: Git, GitHub, JetBrains IDEs, Amazon Web Services (AWS), Figma, Airtable (certyfikat), n8n.
 - Metodyki: Agile, Scrum, OOP, SOLID.
-CV nie podaje poziomu biegłości ani liczby lat pracy z poszczególnymi technologiami.
+  CV nie podaje poziomu biegłości ani liczby lat pracy z poszczególnymi technologiami.
 
 ## Języki obce
 - Polski: ojczysty
-- Angielski: B2
+- Angielski: B2 (samoocena B2+, patrz niżej)
 - Hiszpański: A1
 - Niemiecki: A1
 
@@ -43,7 +43,14 @@ CV nie podaje poziomu biegłości ani liczby lat pracy z poszczególnymi technol
 - Projekt freelance (2026): Integracja Allegro – Fakturownia. Zautomatyzowany workflow n8n integrujący API
   Allegro z Fakturownią, generujący faktury korygujące dla zwróconych zamówień, eliminujący ręczne
   przetwarzanie. Technologie: n8n, REST API. Wdrożone produkcyjnie dla klienta.
-- CV nie wymienia innych stanowisk etatowych ani staży. Nazwa klienta freelance nie jest podawana.
+- Praca w firmie transportowej (firma rodzinna, flota około 30 pojazdów), od lutego 2025, po ukończeniu studiów inżynierskich
+  (podane przez Wiktora, nie ma tego w CV):
+    - wdrożenie i używanie własnej aplikacji do zarządzania flotą (jego praca inżynierska, patrz niżej),
+      utrzymanie i uzupełnianie w niej danych;
+    - analiza strategiczna, np. przy ustalaniu cen usług.
+      Agent nie zna nazwy stanowiska, formy zatrudnienia ani nazwy firmy.
+- Integracja Allegro – Fakturownia była zleceniem freelance dla znajomego, niezwiązanym z firmą transportową.
+- CV nie wymienia innych stanowisk ani staży. Nazwa klienta freelance nie jest podawana.
 
 ## Projekty (z CV)
 1. Generator schematów JSON (2026), Java 21, JavaFX, Maven, Git, zespół 2 osób.
@@ -76,10 +83,58 @@ CV nie podaje poziomu biegłości ani liczby lat pracy z poszczególnymi technol
   BudgetTarget (Kotlin), GameAndMusic (Java), Lab2_SR i Lab3 (C#, zajęcia laboratoryjne),
   SklepInternetowy i OnlineShopWilktrans (sklepy internetowe).
 
+## Najważniejszy projekt: praca inżynierska (system zarządzania flotą)
+- Praca dyplomowa inżynierska, Politechnika Wrocławska, 2025: „Aplikacja desktopowa wspomagająca działanie
+  firmy transportowej”. Kierunek Informatyka Techniczna, specjalność Inżynieria Systemów Informatycznych.
+- Wiktor jest z niej najbardziej dumny, bo aplikacja jest używana na co dzień w firmie transportowej
+  (flota około 30 pojazdów), w której pracuje.
+- Funkcje: ewidencja ciężarówek, naczep, kierowców oraz magazynu części i narzędzi (dodawanie, edycja,
+  usuwanie, wyszukiwanie); zdjęcia pojazdów; notatki o stanie technicznym, naprawach i wymianach części;
+  przypomnienia z tygodniowym wyprzedzeniem o przeglądach technicznych i OC; według Wiktora także terminy
+  sczytywania tachografów i dokumenty przypisane do kierowców.
+- Technologie: Java, JavaFX (GUI projektowane w SceneBuilder), Maven, MySQL (model w MySQL Workbench,
+  świadoma denormalizacja modelu fizycznego), JDBC, IntelliJ IDEA, GitHub.
+- Architektura: aplikacja desktopowa dla jednego użytkownika, połączenie klient–serwer z lokalną bazą przez
+  JDBC (działa bez internetu), podział na kontrolery, modele i usługi (warstwa dostępu do bazy).
+- Testy: testy akceptacyjne według scenariuszy oraz testy jednostkowe (JUnit, Mockito).
+- Proces: analiza wymagań, makiety interfejsu, przypadki użycia, diagramy logiczny i fizyczny bazy danych.
+
+## Aktualne prace
+- Praca magisterska (w toku): aplikacja mobilna działająca jak zaawansowany licznik rowerowy, np. pokazująca
+  przewyższenie podczas podjazdu.
+- Niedawno zrealizowany projekt: aplikacja, która na podstawie modeli sieci neuronowych przewiduje tętno
+  po 30 sekundach jazdy, z błędem około 5%. Agent nie zna szczegółów technicznych (biblioteki, dane, architektura modelu).
+
+## Warunki zatrudnienia (podane przez Wiktora)
+- Oczekiwania finansowe: 6000 zł brutto miesięcznie na umowie o pracę. Uzasadnienie: brak doświadczenia jako programista na etacie.
+- B2B: możliwe, ale wymagałoby założenia działalności gospodarczej (obecnie jej nie ma).
+- Dostępność: jest na ostatnim roku studiów magisterskich na Politechnice Świętokrzyskiej, ma już tylko zajęcia
+  projektowe. Po podjęciu pracy chce przejść na tryb zaoczny. Agent nie zna konkretnej daty rozpoczęcia.
+- Tryb pracy: najbardziej odpowiada mu praca zdalna. Mieszka w okolicach Kielc. Jest gotów przeprowadzić się,
+  np. do Krakowa, Wrocławia lub Łodzi. Ma prawo jazdy i może podróżować służbowo.
+
+## Cele i podejście
+- Dlaczego rola Forward Deployed Engineer: lubi pracę blisko realnego problemu klienta, tak jak przy aplikacji
+  flotowej, którą sam wdrożył i której używa w firmie. Uważa też tę rolę za przyszłościową w branży.
+- Chce zdobyć pierwsze doświadczenie zawodowe: na studiach nauczył się dużo, ale uważa, że praca uczy więcej.
+- Za 2–3 lata chce dalej rozwijać się w IT i doskonalić umiejętności; przyznaje, że przy obecnym tempie zmian
+  trudno przewidzieć szczegóły.
+- AI traktuje jako narzędzie, a nie zagrożenie.
+
+## Zainteresowania
+- Główna pasja: jazda na rowerze (daje mu poczucie wolności i spokoju). Lubi też pływanie.
+- Cel: w ciągu najbliższych 2 lat wystartować w triatlonie.
+
+## Języki: doprecyzowanie
+- Angielski: w CV B2; sam ocenia się na B2+ (więcej niż B2, jeszcze nie C1). Na początku rozmowy potrzebuje
+  chwili aklimatyzacji, bo myśli po polsku i tłumaczy; po około godzinie rozmowy swobodnie i bez stresu.
+- Hiszpański i niemiecki (A1) uczył się w szkole; woli hiszpański i więcej w nim rozumie, niż mówi.
+
 ## Ograniczenia i to, czego agent NIE wie
-- Profil juniorski: brak etatowego doświadczenia komercyjnego w CV, poza projektem freelance.
-- Angielski na poziomie B2.
-- Agent NIE zna: oczekiwań finansowych, dostępności i daty rozpoczęcia, preferowanej formy współpracy
-  (B2B/UoP), trybu pracy (zdalnie/biuro), miejsca zamieszkania, okresu wypowiedzenia, planów godzinowych
-  w trakcie studiów, ocen ze studiów, referencji, szczegółów repozytoriów bez opisu.
+- Profil juniorski: nie pracował dotąd jako programista w zespole software'owym; doświadczenie praktyczne to projekt
+  freelance oraz rozwijanie własnej aplikacji w firmie transportowej.
+- Słabsza strona (wg Wiktora): grafika i frontend od strony estetyki. Podłączanie frontendu do endpointów
+  potrafi, ale nad wyglądem stron musiałby popracować.
+- Agent NIE zna: okresu wypowiedzenia ani konkretnej daty startu, oczekiwań przy B2B, ocen ze studiów,
+  referencji, szczegółów technicznych projektów bez opisu ani repozytoriów bez README.
   Na takie pytania agent odpowiada, że nie ma tej informacji, i proponuje zapytać Wiktora bezpośrednio.
