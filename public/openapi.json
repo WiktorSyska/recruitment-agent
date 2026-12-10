@@ -1,0 +1,64 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Wiktor Syska – recruitment agent API",
+    "version": "1.0.0",
+    "description": "Ask questions about candidate Wiktor Syska. Answers come only from a verified profile; the agent says when it does not know."
+  },
+  "servers": [{ "url": "/" }],
+  "components": {
+    "securitySchemes": { "bearer": { "type": "http", "scheme": "bearer", "bearerFormat": "mkm_<payload>.<hmac>" } },
+    "schemas": {
+      "Turn": {
+        "type": "object",
+        "required": ["role", "content"],
+        "properties": { "role": { "type": "string", "enum": ["user", "assistant"] }, "content": { "type": "string" } }
+      },
+      "Error": { "type": "object", "properties": { "error": { "type": "string" } } }
+    }
+  },
+  "security": [{ "bearer": [] }],
+  "paths": {
+    "/api/chat": {
+      "post": {
+        "summary": "Ask the agent a question",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": ["message"],
+                "properties": {
+                  "message": { "type": "string", "maxLength": 1500 },
+                  "history": { "type": "array", "maxItems": 8, "items": { "$ref": "#/components/schemas/Turn" } }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Answer",
+            "content": { "application/json": { "schema": {
+              "type": "object",
+              "properties": {
+                "answer": { "type": "string" },
+                "flagged": { "type": "string", "enum": ["prompt_injection", "output_blocked"], "description": "Present when the request was refused by a guard." }
+              }
+            } } }
+          },
+          "400": { "description": "Invalid input", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Error" } } } },
+          "401": { "description": "Missing, invalid or expired token", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Error" } } } },
+          "429": { "description": "Rate limit or daily budget exceeded", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Error" } } } }
+        }
+      }
+    },
+    "/api/mcp": {
+      "post": { "summary": "MCP server (Streamable HTTP, JSON-RPC 2.0, stateless)", "responses": { "200": { "description": "JSON-RPC response" } } }
+    },
+    "/api/health": {
+      "get": { "summary": "Liveness", "security": [], "responses": { "200": { "description": "ok" } } }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Wiktor Syska – agent rekrutacyjny</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>Wiktor Syska <span>agent rekrutacyjny</span></h1>
+      <p class="sub">Zapytaj o doświadczenie, projekty, kompetencje i ograniczenia. Agent odpowiada tylko na podstawie zweryfikowanego profilu i mówi, gdy czegoś nie wie.</p>
+      <nav><a href="/docs.html">Dostęp programowy (REST / MCP)</a></nav>
+    </header>
+
+    <section id="login" class="card">
+      <label for="token">Kod dostępu</label>
+      <div class="row">
+        <input id="token" type="password" autocomplete="off" placeholder="mkm_…">
+        <button id="save-token">Wejdź</button>
+      </div>
+      <p class="hint">Kod przechowywany jest tylko w tej karcie przeglądarki (sessionStorage).</p>
+    </section>
+
+    <section id="chat" class="card" hidden>
+      <div id="messages" aria-live="polite"></div>
+      <div class="suggestions">
+        <button class="chip">Jakie ma doświadczenie komercyjne?</button>
+        <button class="chip">Opowiedz o rozproszonym solverze TSP.</button>
+        <button class="chip">What are his main limitations?</button>
+        <button class="chip">Jakie ma oczekiwania finansowe?</button>
+      </div>
+      <form id="form" class="row">
+        <textarea id="input" rows="2" maxlength="1500" placeholder="Zadaj pytanie o Wiktora…" required></textarea>
+        <button type="submit" id="send">Wyślij</button>
+      </form>
+      <button id="logout" class="link">Wyloguj</button>
+    </section>
+  </main>
+  <script src="/app.js" defer></script>
+</body>
+</html>

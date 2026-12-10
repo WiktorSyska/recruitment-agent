@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Wiktor Syska – agent rekrutacyjny: API</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main class="app">
+  <h1>Dostęp programowy <span>REST API i MCP · <a href="/">wróć do czatu</a></span></h1>
+
+  <h2>Autoryzacja</h2>
+  <p>Każde wywołanie wymaga nagłówka <code>Authorization: Bearer &lt;token&gt;</code>. Token (<code>mkm_…</code>) jest podpisany HMAC, ma datę ważności i można go unieważnić. Ten sam token działa w czacie webowym.</p>
+
+  <h2>REST: <code>POST /api/chat</code></h2>
+  <pre><code>curl -s <span class="origin"></span>/api/chat \
+  -H "Authorization: Bearer $MKM_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"message": "Jakie ma doświadczenie z Javą?"}'</code></pre>
+  <p>Odpowiedź: <code>{"answer": "..."}</code>. Pytanie uzupełniające: dodaj <code>"history": [{"role":"user","content":"..."},{"role":"assistant","content":"..."}]</code> (maks. 8 ostatnich wiadomości). Specyfikacja: <a href="/openapi.json">openapi.json</a>.</p>
+
+  <h2>MCP (Streamable HTTP): <code>POST /api/mcp</code></h2>
+  <p>Bezstanowy serwer MCP, odpowiedzi JSON. Narzędzia: <code>ask_about_candidate</code> (pytanie do agenta) i <code>get_candidate_profile</code> (dane źródłowe, bez LLM).</p>
+  <pre><code>curl -s <span class="origin"></span>/api/mcp \
+  -H "Authorization: Bearer $MKM_TOKEN" \
+  -H "Content-Type: application/json" \
+  -H "Accept: application/json, text/event-stream" \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call",
+       "params":{"name":"ask_about_candidate",
+                 "arguments":{"question":"What are his main limitations?"}}}'</code></pre>
+  <p>Konfiguracja klienta MCP (np. Claude Desktop / Cursor przez <code>mcp-remote</code>):</p>
+  <pre><code>{
+  "mcpServers": {
+    "wiktor-syska": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "<span class="origin"></span>/api/mcp",
+               "--header", "Authorization: Bearer ${MKM_TOKEN}"],
+      "env": { "MKM_TOKEN": "mkm_..." }
+    }
+  }
+}</code></pre>
+
+  <h2>Limity</h2>
+  <table>
+    <tr><th>Limit</th><th>Wartość</th></tr>
+    <tr><td>Długość pytania</td><td>1500 znaków</td></tr>
+    <tr><td>Zapytania na token</td><td>20 / 10 min, 150 / dzień</td></tr>
+    <tr><td>Zapytania z jednego IP</td><td>40 / 10 min</td></tr>
+    <tr><td>Budżet całego agenta</td><td>500 zapytań i 400 tys. tokenów LLM dziennie</td></tr>
+    <tr><td>Odpowiedź modelu</td><td>maks. 700 tokenów</td></tr>
+  </table>
+  <p>Przekroczenie limitu: HTTP 429 z komunikatem w polu <code>error</code>. W MCP: wynik narzędzia z <code>isError: true</code>.</p>
+</main>
+<script src="/docs.js" defer></script>
+</body>
+</html>

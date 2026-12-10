@@ -1,0 +1,13 @@
+{
+  "name": "wiktor-syska-recruitment-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "ALLOW_MEMORY_LIMITS=1 node scripts/dev-server.mjs",
+    "test": "node --test tests/*.test.js",
+    "token": "node scripts/issue-token.mjs",
+    "redteam": "node scripts/redteam.mjs"
+  }
+}
